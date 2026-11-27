@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Verified Brand Tokens from chelectricalcontractor.com Elementor Global Kit */
+  --color-ch-charcoal: #181818;
+  --color-ch-ink: #111111;
+  --color-ch-muted: #525252;
+  --color-ch-volt: #FED800;
+  --color-ch-volt-hover: #E8C500;
+  --color-ch-brass: #8C731E;
+  --color-ch-brass-dark: #6E5915;
+  --color-ch-surface: #F5F5F5;
+  --color-ch-border: #E5E5E5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ch-charcoal);
+    background-color: #ffffff;
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "CH Electrical Contractor — Southampton",
+  "description": "Residential and commercial electrical installations, solar PV, battery storage, EV charging, rewiring, and EICR testing across Southampton and Hampshire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
